@@ -1,0 +1,87 @@
+/* Общие стили */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+/* ----- Header для ссылок на таски ----- */
+header {
+  background-color: black; /* синий фон */
+  padding: 1rem;
+}
+header nav ul {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+header nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* ----- Bootstrap Navbar (внутри таска) ----- */
+.navbar-brand {
+  font-size: 1.5rem;
+}
+
+/* Карточки проектов */
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+/* Footer */
+footer {
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 15px;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+/* ----- Media Queries ----- */
+
+/* Tablets */
+@media (max-width: 992px) {
+  body {
+    font-size: 15px;
+  }
+  .navbar-brand {
+    font-size: 1.3rem;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  body {
+    font-size: 14px;
+  }
+  .navbar-brand {
+    font-size: 1.1rem;
+  }
+  footer {
+    font-size: 0.8rem;
+  }
+}
